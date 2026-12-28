@@ -1,0 +1,17 @@
+{
+  "name": "persian-slug-js",
+  "version": "1.0.0",
+  "description": "Zero-dependency Unicode & Finglish URL slug generator tailored for Persian, Arabic, and mixed-language titles.",
+  "type": "module",
+  "exports": {
+    ".": "./src/slugify.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "license": "MIT",
+  "author": "Aria Esmaeilzadeh",
+  "engines": {
+    "node": ">=18"
+  }
+}
