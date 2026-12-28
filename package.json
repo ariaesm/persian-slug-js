@@ -6,6 +6,29 @@
   "exports": {
     ".": "./src/slugify.js"
   },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "persian",
+    "farsi",
+    "slug",
+    "slugify",
+    "seo",
+    "rtl",
+    "i18n",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ariaesm/persian-slug-js.git"
+  },
+  "homepage": "https://github.com/ariaesm/persian-slug-js#readme",
+  "bugs": {
+    "url": "https://github.com/ariaesm/persian-slug-js/issues"
+  },
   "scripts": {
     "test": "node --test tests/*.test.js"
   },
